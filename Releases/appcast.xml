@@ -3,6 +3,21 @@
     <channel>
         <title>nRF-Connect</title>
         <item>
+            <title>2.8.4</title>
+            <pubDate>Fri, 11 Dec 2026 10:47:58 +0000</pubDate>
+            <sparkle:version>1431</sparkle:version>
+            <sparkle:shortVersionString>2.8.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac-2-8-4-b1431.dmg" length="26457280" type="application/octet-stream" sparkle:edSignature="Z21tvxsm0l4xHBOnbmS02GadG59Kwt1q2dC13FiCJ0FB9SzPEQVCbgd/3eFDZbG/Ho3goZlYUP0WjySkqXiXDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1431-1322.delta" sparkle:deltaFrom="1322" length="3236042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bNAg6ZWZZURZnqGiT1DyoJ8WUA/11OWNeZ5uR4ZoKiY9WCacSIk9KJL/ppMcgQIqad8xFjb1vtuj9/Synw/dDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1431-1159.delta" sparkle:deltaFrom="1159" length="4427286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wh64HEkWS10CFe1ht6NeJRsiak9HEdIIppmoizWUQOJPX+bSP6fokBleyOJZaR7ZfWC4Q/P3EVW601JvMYTvCg=="/>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1431-1127.delta" sparkle:deltaFrom="1127" length="4733906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QaeiEOn6OGf0Jp67wI2mFlvBjd67YWv9QCCccTncxQuzw0A/dOLk0k95yr58+lJkJIq22g3Qe7KNijojtEyrBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1431-1024.delta" sparkle:deltaFrom="1024" length="7004122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="immAYY5S8myCLgg8rVJOVG1dDqNrvtIw+YqW88fbs1Y30imbeFKWgacMRitTj9dqr9CDGsvyKPAXJviAckSNCg=="/>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1431-813.delta" sparkle:deltaFrom="813" length="7928734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M/gGOEroshkW3yiGMqItQ634YbhIskf6FANANUSK0a2eqxJDBKai4Wek6o6wadRXROlY5LQCG4O7zGi1wOs7Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.8.3</title>
             <pubDate>Wed, 30 Sep 2026 15:36:04 +0100</pubDate>
             <sparkle:version>1322</sparkle:version>
@@ -33,21 +48,6 @@
             </sparkle:deltas>
         </item>
         <item>
-            <title>2.8.1</title>
-            <pubDate>Fri, 22 May 2026 11:14:25 +0100</pubDate>
-            <sparkle:version>1127</sparkle:version>
-            <sparkle:shortVersionString>2.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF-Connect-2-8-1-b1127.dmg" length="38334976" type="application/octet-stream" sparkle:edSignature="F/k1r6IP4gTqu6lKoHi4Tlan0dQ25SoiTiidubveoZpV5WW7qHM7DpnIHTvG2Bd+69HjW6rTlxeZzAhupmBuCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1127-1024.delta" sparkle:deltaFrom="1024" length="4623090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="980464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LJ6SC6bclUVRRQOpl3BB2jJ66EfEkKhn6RJ366lKK9fGMNBQsqx+0lRvmzDOrrMuc2d3a9J4gs9yPP32AYOjCg=="/>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1127-813.delta" sparkle:deltaFrom="813" length="5992266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hAW60s1oRtau+F4ym9z9+msRf0zmIO8kUJTLhXDJeFkKdAv/Ub3Ex9/5970MW2ByJAr3s6gYYwy3b/7GGbZfAw=="/>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1127-810.delta" sparkle:deltaFrom="810" length="5989498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gIwvd8ag/aXMHTjmJg8J9HQuOZ5uAqylx7V1JJXEwSvZO/SF5KmU2C/pbZm+kRJTWw9M1nCJSho33zjn9h6MAQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1127-773.delta" sparkle:deltaFrom="773" length="6040302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="73YMMtJtq2TK+pWWXSajLAL1kVNcCHQaOLxtZfhqP6ODiQBV5eesDTcA+yV7yhzOqBuPcd5nSIssopezpLExCg=="/>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac1127-597.delta" sparkle:deltaFrom="597" length="7813474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gTXM0dJjBVp3K/WxipU8tRYA+FEQKkRyUUaGE1uYgXntY8zqcnfG36w3Jos2tD1iKNyqvdsmptWm5fUiJbluBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
             <title>2.7.23</title>
             <pubDate>Thu, 11 Dec 2025 10:04:33 +0000</pubDate>
             <sparkle:version>597</sparkle:version>
@@ -56,7 +56,7 @@
             <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF-Connect-2-7-23-b597.dmg" length="77567072" type="application/octet-stream" sparkle:edSignature="3PYxL+c+NyKwBz0mf99WAP6IsP/HvinIY10eIg3jXMr7wFCMD+dZ1v05b+4yksWv0nKWhwR/x03rddeWvqBNCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac597-495.delta" sparkle:deltaFrom="495" length="3391970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e92LbL9ApUbrnZQmr2hj1GrjXGhaBF/7drrzJOIKKhiTItxQJ4PTnDJjruGbypeSCmE1YVQ/ozZuwKkHvrztDw=="/>
-                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac597-197.delta" sparkle:deltaFrom="197" length="9411366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="864864" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Od7/bWKUm1CwsuyxxYTFozqV9zsZUGei6P6Hg9G6EfQDDrp6PWgorYUap6Z+XQi+qHYLpiVOoXZhnV8PWvN0Cg=="/>
+                <enclosure url="https://raw.githubusercontent.com/NordicSemiconductor/IOS-nRF-Connect/refs/heads/master/Releases/nRF%20Connect%20for%20Mac597-197.delta" sparkle:deltaFrom="197" length="9411366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="864864" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Od7/bWKUm1CwsuyxxYTFozqV9zsZUGei6P6Hg9G6EfQDDrp6PWgorYUap6Z+XQi+qHYLpiVOoXZhnV8PWvN0Cg=="/>
             </sparkle:deltas>
         </item>
         <item>
